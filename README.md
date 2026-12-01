@@ -62,7 +62,7 @@ I've competed in the Student Cluster Competition at SC25 and SC26, earning top s
 | Project | What it is | Tech |
 |:--|:--|:--|
 | [**deal.II mixed precision**](https://github.com/jacobldavis/dealii/tree/mixed_test) | Mixed-precision support for the GPU matrix-free path of the deal.II finite element library | C++ · Kokkos · CUDA |
-| [**UVM Eviction**](https://github.com/jacobldavis/uvm-eviction) | Metrics using fault data to characterize memory access and allocation policy decision tree for NVIDIA's unified virtual memory driver that runs online and looks at the kernel level | C · UVM driver |
+| [**UVM Eviction**](https://github.com/jacobldavis/uvm-eviction) | Online metrics using fault data to characterize memory access at the kernel level and an allocation policy decision tree for NVIDIA's UVM driver | C |
 | [**BAYESTAR / ligo.skymap**](https://github.com/jacobldavis/ligo.skymap) | Sky localization reimplemented for the GPU, about 5x faster | Python · JAX |
 | [**Cubic Interpolation**](https://github.com/jacobldavis/CubicInterpolation) | One BAYESTAR kernel benchmarked across GPU and parallel programming frameworks | C, C++, Python, CUDA, OpenCL |
 | [**HPC Mini Cluster**](https://github.com/jacobldavis/HPC-Mini-Cluster) | A step-by-step build of a Raspberry Pi cluster that runs OpenMPI jobs | Raspberry Pi · OpenMPI |
