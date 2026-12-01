@@ -37,16 +37,11 @@ offline:  violinist in the Clemson University Symphony Orchestra
 - 🎤 Presented at the 247th Meeting of the American Astronomical Society
 - 🏅 Most Impactful Award, Clemson HPC Day 2025
 
-## 🖥️ Student Cluster Competition
+## 📰 Featured in
 
 I've competed in the Student Cluster Competition at SC25 and SC26, earning top scores and 1st place in the interviews on climate emulator and simulator applications both times.
 
-| | Team | Read more |
-|:--|:--|:--|
-| **SC26** | High Performance Commenters (Clemson + Coastal Carolina) | [Twenty Years of the Student Cluster Competition](https://sc26.supercomputing.org/2026/10/twenty-years-of-the-student-cluster-competition/) |
-| **SC25** | Clemson University | [Ignition Point: Students Power Up for the Ultimate HPC Challenge at SC25](https://sc25.supercomputing.org/2025/09/ignition-point-students-power-up-for-the-ultimate-hpc-challenge-at-sc25/) |
-
-## 📰 Featured in
+I've also been featured in a news story about VIPR-GS interns and Clemson's annual hackathon, CUhackit.
 
 | Outlet | Story |
 |:--|:--|
