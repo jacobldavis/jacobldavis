@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:522D80,100:F56600&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&desc=computer%20scientist%20%E2%80%A2%20researcher%20%E2%80%A2%20mathematician&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Jacob Davis: computer scientist, researcher, mathematician" />
 
 <a href="https://jacobldavis.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=F56600&center=true&vCenter=true&width=720&height=40&lines=Making+scientific+code+go+fast+on+GPUs;HPC+%E2%80%A2+parallel+algorithms+%E2%80%A2+systems+software;CS+%2B+Math+%40+Clemson+%7C+prev+%40+Google%2C+NASA;Student+Cluster+Competition+%40+SC25+%2B+SC26" alt="Typing animation: HPC, parallel algorithms, systems software" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=F56600&center=true&vCenter=true&width=720&height=40&lines=HPC+%E2%80%A2+parallel+algorithms+%E2%80%A2+systems+software;CS+%2B+Math+%40+Clemson+%7C+prev+%40+Google%2C+NASA;Student+Cluster+Competition+%40+SC25+%2B+SC26" alt="Typing animation: HPC, parallel algorithms, systems software" />
 </a>
 
 <br />
@@ -59,15 +59,15 @@ I've competed in the Student Cluster Competition at SC25 and SC26, earning top s
 
 ### HPC and systems
 
-| Project | What it is | Stack |
+| Project | What it is | Tech |
 |:--|:--|:--|
 | [**deal.II mixed precision**](https://github.com/jacobldavis/dealii/tree/mixed_test) | Mixed-precision support for the GPU matrix-free path of the deal.II finite element library | C++ · Kokkos · CUDA |
-| [**UVM Eviction**](https://github.com/jacobldavis/uvm-eviction) | Eviction methods for NVIDIA's unified virtual memory driver, with kernel modules that log GPU page faults, prefetches, and evictions | C · Linux kernel |
+| [**UVM Eviction**](https://github.com/jacobldavis/uvm-eviction) | Eviction methods for NVIDIA's unified virtual memory driver, with kernel modules that log GPU page faults, prefetches, and evictions | C · UVM driver |
 | [**BAYESTAR / ligo.skymap**](https://github.com/jacobldavis/ligo.skymap) | Sky localization reimplemented for the GPU, about 5x faster | Python · JAX |
-| [**Cubic Interpolation**](https://github.com/jacobldavis/CubicInterpolation) | One BAYESTAR kernel benchmarked across GPU and parallel programming frameworks | C |
+| [**Cubic Interpolation**](https://github.com/jacobldavis/CubicInterpolation) | One BAYESTAR kernel benchmarked across GPU and parallel programming frameworks | C, C++, Python, CUDA, OpenCL |
 | [**HPC Mini Cluster**](https://github.com/jacobldavis/HPC-Mini-Cluster) | A step-by-step build of a Raspberry Pi cluster that runs OpenMPI jobs | Raspberry Pi · OpenMPI |
 
-### Hackathon builds
+### Hackathon projects
 
 | Project | What it is | Award |
 |:--|:--|:--|
