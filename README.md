@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:522D80,100:F56600&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&desc=computer%20scientist%20%E2%80%A2%20researcher%20%E2%80%A2%20mathematician&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Jacob Davis: computer scientist, researcher, mathematician" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:064E3B,100:34D399&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&desc=computer%20scientist%20%E2%80%A2%20researcher%20%E2%80%A2%20mathematician&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Jacob Davis: computer scientist, researcher, mathematician" />
 
 <a href="https://jacobldavis.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=F56600&center=true&vCenter=true&width=720&height=40&lines=HPC+%E2%80%A2+parallel+algorithms+%E2%80%A2+systems+software;CS+%2B+Math+%40+Clemson+%7C+prev+%40+Google%2C+NASA;Student+Cluster+Competition+%40+SC25+%2B+SC26" alt="Typing animation: HPC, parallel algorithms, systems software" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&height=40&lines=HPC+%E2%80%A2+parallel+algorithms+%E2%80%A2+systems+software;CS+%2B+Math+%40+Clemson+%7C+prev+%40+Google%2C+NASA;Student+Cluster+Competition+%40+SC25+%2B+SC26" alt="Typing animation: HPC, parallel algorithms, systems software" />
 </a>
 
 <br />
 
-<a href="https://jacobldavis.com/"><img src="https://img.shields.io/badge/jacobldavis.com-F56600?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://www.linkedin.com/in/jacob-leig-davis/"><img src="https://img.shields.io/badge/LinkedIn-522D80?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://jacobldavis.com/Jacob_Davis_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-F56600?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé" /></a>
-<a href="https://iopscience.iop.org/article/10.1088/1538-3873/aeb97b"><img src="https://img.shields.io/badge/PASP%20Paper-522D80?style=for-the-badge&logo=doi&logoColor=white" alt="PASP paper" /></a>
+<a href="https://jacobldavis.com/"><img src="https://img.shields.io/badge/jacobldavis.com-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/jacob-leig-davis/"><img src="https://img.shields.io/badge/LinkedIn-065F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://jacobldavis.com/Jacob_Davis_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-10B981?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé" /></a>
+<a href="https://iopscience.iop.org/article/10.1088/1538-3873/aeb97b"><img src="https://img.shields.io/badge/PASP%20Paper-065F46?style=for-the-badge&logo=doi&logoColor=white" alt="PASP paper" /></a>
 
 </div>
 
@@ -93,4 +93,4 @@ I've also been featured in a news story about VIPR-GS interns and Clemson's annu
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:522D80,100:F56600" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:064E3B,100:34D399" width="100%" alt="" />
