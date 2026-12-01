@@ -35,7 +35,7 @@ offline:  violinist in the Clemson University Symphony Orchestra
 
 - 📄 Published in [*Publications of the Astronomical Society of the Pacific*](https://iopscience.iop.org/article/10.1088/1538-3873/aeb97b)
 - 🎤 Presented at the 247th Meeting of the American Astronomical Society
-- 🏅 Most Impactful Award, Clemson HPC Day
+- 🏅 Most Impactful Award, Clemson HPC Day 2025
 
 ## 🖥️ Student Cluster Competition
 
