@@ -56,7 +56,7 @@ I've also been featured in a news story about VIPR-GS interns and Clemson's annu
 
 | Project | What it is | Tech |
 |:--|:--|:--|
-| [**deal.II mixed precision**](https://github.com/jacobldavis/dealii/tree/mixed_test) | Mixed-precision support for the GPU matrix-free path of the deal.II finite element library | C++ · Kokkos · CUDA |
+| [**deal.II mixed precision**](https://github.com/jacobldavis/dealii) | Mixed-precision support for the GPU matrix-free path of the deal.II finite element library | C++ · Kokkos · CUDA |
 | [**UVM Eviction**](https://github.com/jacobldavis/uvm-eviction) | Online metrics using fault data to characterize memory access at the kernel level and an allocation policy decision tree for NVIDIA's UVM driver | C |
 | [**BAYESTAR / ligo.skymap**](https://github.com/jacobldavis/ligo.skymap) | Sky localization reimplemented for the GPU, about 5x faster | Python · JAX |
 | [**Cubic Interpolation**](https://github.com/jacobldavis/CubicInterpolation) | One BAYESTAR kernel benchmarked across GPU and parallel programming frameworks | C, C++, Python, CUDA, OpenCL |
