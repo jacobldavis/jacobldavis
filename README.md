@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:064E3B,100:34D399&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&desc=computer%20scientist%20%E2%80%A2%20researcher%20%E2%80%A2%20mathematician&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Jacob Davis: computer scientist, researcher, mathematician" />
-
-<a href="https://jacobldavis.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&height=40&lines=HPC+%E2%80%A2+parallel+algorithms+%E2%80%A2+systems+software;CS+%2B+Math+%40+Clemson+%7C+prev+%40+Google%2C+NASA;Student+Cluster+Competition+%40+SC25+%2B+SC26" alt="Typing animation: HPC, parallel algorithms, systems software" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:064E3B,100:34D399&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&desc=computer%20scientist%20%E2%80%A2%20researcher%20%E2%80%A2%20mathematician&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Jacob Davis" />
 
 <br />
 
