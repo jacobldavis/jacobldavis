@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:064E3B,100:34D399&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&desc=computer%20scientist%20%E2%80%A2%20researcher%20%E2%80%A2%20mathematician&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Jacob Davis" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:064E3B,100:34D399&text=Jacob%20Davis&fontColor=ffffff&fontSize=58&fontAlignY=35&animation=fadeIn" width="100%" alt="Jacob Davis" />
 
 <br />
 
