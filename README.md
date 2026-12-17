@@ -41,6 +41,7 @@ I've also been featured in a news story about VIPR-GS interns and Clemson's annu
 
 | Outlet | Story |
 |:--|:--|
+| **MLCommons** | [Llama 2 70B on a 10 kW rack limit](https://mlcommons.org/2026/12/fine-tuning-llama-10-kw-rack/) |
 | **SC26** | [Twenty Years of the Student Cluster Competition](https://sc26.supercomputing.org/2026/10/twenty-years-of-the-student-cluster-competition/) |
 | **Clemson News** | [What keeps these students up all night? (Hint: It isn't studying)](https://news.clemson.edu/what-keeps-these-students-up-all-night-hint-it-isnt-studying/) |
 | **SC25** | [Ignition Point: Students Power Up for the Ultimate HPC Challenge at SC25](https://sc25.supercomputing.org/2025/09/ignition-point-students-power-up-for-the-ultimate-hpc-challenge-at-sc25/) |
